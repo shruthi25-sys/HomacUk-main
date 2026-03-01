@@ -15,15 +15,15 @@ export function Navbar() {
 
   const navItems = [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about" },
-    { label: "Courses", href: "/courses" },
-    { label: "11+", href: "/11-plus" },
-    { label: "Gallery", href: "/gallery" },
     { label: "Abacus", href: "/abacus" },
+    { label: "11+", href: "/11-plus" },
+    { label: "Course", href: "/courses" },
+    { label: "Gallery", href: "/gallery" },
+    { label: "Upcoming Event", href: "/upcoming-events" },
     { label: "Franchise", href: "/franchise" },
-    { label: "Contact", href: "/contact" },
+    { label: "About", href: "/about" },
     { label: "Denmark", href: "/denmark" },
-    {label: "Upcoming events", href: "/upcoming-events"},
+    { label: "Contact", href: "/contact" },
   ]
 
   const isActive = (href: string) => {
@@ -43,8 +43,8 @@ export function Navbar() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 flex-shrink-0">
+          {/* Logo - Left aligned */}
+          <Link href="/" className="flex items-center gap-2 flex-shrink-0 mr-4">
             <motion.div
               className="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 flex items-center justify-center text-white font-bold text-lg shadow-md"
               whileHover={{ scale: 1.05 }}
@@ -52,20 +52,20 @@ export function Navbar() {
             >
               H
             </motion.div>
-            <span className="text-xl font-bold">
+            <span className="text-xl font-bold whitespace-nowrap">
               <span className="text-gray-800">Homac</span>{" "}
               <span className="text-orange-500">UK</span>
             </span>
           </Link>
 
-          {/* Desktop Navigation - Centered pill container */}
+          {/* Desktop Navigation - Centered */}
           <div className="hidden lg:flex items-center justify-center flex-1">
-            <div className="flex items-center bg-white rounded-full border border-gray-200 shadow-sm px-2 py-1.5">
+            <div className="flex items-center bg-white rounded-full border border-gray-200 shadow-sm px-1.5 py-1.5 overflow-x-auto scrollbar-hide" style={{ maxWidth: "fit-content" }}>
               {navItems.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-4 py-2 text-sm font-medium rounded-full transition-all duration-200 whitespace-nowrap ${
+                  className={`px-3 xl:px-4 py-2 text-xs xl:text-sm font-medium rounded-full transition-all duration-200 whitespace-nowrap ${
                     isActive(item.href)
                       ? "bg-gradient-to-r from-amber-400 to-orange-500 text-white shadow-sm"
                       : "text-gray-600 hover:text-gray-900 hover:bg-gray-50"
@@ -78,11 +78,11 @@ export function Navbar() {
           </div>
 
           {/* Right side buttons */}
-          <div className="hidden lg:flex items-center gap-3 flex-shrink-0">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-3 flex-shrink-0 ml-4">
             {/* Admin Button */}
             <Link href="/admin/login">
               <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                <Button className="text-sm px-5 bg-slate-700 hover:bg-slate-800 text-white rounded-full font-medium shadow-md hover:shadow-lg transition-all">
+                <Button className="text-xs xl:text-sm px-3 xl:px-5 bg-slate-700 hover:bg-slate-800 text-white rounded-full font-medium shadow-md hover:shadow-lg transition-all whitespace-nowrap">
                   Admin
                 </Button>
               </motion.div>
@@ -93,7 +93,7 @@ export function Navbar() {
                 {user ? (
                   <Link href="/dashboard">
                     <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                      <Button className="text-sm px-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all">
+                      <Button className="text-xs xl:text-sm px-3 xl:px-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all whitespace-nowrap">
                         Dashboard
                       </Button>
                     </motion.div>
@@ -101,13 +101,13 @@ export function Navbar() {
                 ) : (
                   <>
                     <Link href="/login">
-                      <span className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors cursor-pointer">
+                      <span className="text-xs xl:text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors cursor-pointer whitespace-nowrap">
                         Sign In
                       </span>
                     </Link>
                     <Link href="/signup">
                       <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
-                        <Button className="text-sm px-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all">
+                        <Button className="text-xs xl:text-sm px-3 xl:px-6 bg-gradient-to-r from-amber-400 to-orange-500 hover:from-amber-500 hover:to-orange-600 text-white rounded-full font-semibold shadow-md hover:shadow-lg transition-all whitespace-nowrap">
                           Get Started
                         </Button>
                       </motion.div>
@@ -116,7 +116,6 @@ export function Navbar() {
                 )}
               </>
             )}
-
           </div>
 
           {/* Mobile Menu Button */}
@@ -191,12 +190,22 @@ export function Navbar() {
                     )}
                   </>
                 )}
-
               </div>
             </motion.div>
           )}
         </AnimatePresence>
       </div>
+
+      {/* Add CSS for hiding scrollbar */}
+      <style jsx>{`
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+        .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+        }
+      `}</style>
     </motion.nav>
   )
 }

@@ -29,27 +29,24 @@ export default function Contact() {
 
   const contactMethods = [
     { icon: Phone, label: "Call Us", value: "+44 20 7183 8000", href: "tel:+442071838000", color: "bg-teal-500" },
-    { icon: Mail, label: "Email Us", value: "info@homacuk.com", href: "mailto:info@homacuk.com", color: "bg-rose-500" },
+    { icon: Mail, label: "Email Us", value: "homacuk@gmail.com", href: "homacuk@gmail.com", color: "bg-rose-500" },
     { icon: MapPin, label: "Visit Us", value: "London, United Kingdom", href: "#", color: "bg-amber-500" },
   ]
 
   const faqs = [
     {
       q: "What is the minimum age to start?",
-      a: "We recommend starting from 4 years old, but assessments can be done for younger children.",
+      a: "We recommend starting from  5 years old, but assessments can be done for younger children.",
     },
     {
-      q: "How long does each course take?",
+      q: "How long does each Stage take?",
       a: "Course duration varies from 6-10 months depending on the level and frequency of classes.",
     },
     {
       q: "Do you offer online classes?",
       a: "Yes, we offer hybrid options. Contact us for more details about our online programs.",
     },
-    {
-      q: "What is the refund policy?",
-      a: "Please contact our support team for detailed information about our refund and cancellation policy.",
-    },
+   
   ]
 
   return (

@@ -961,7 +961,7 @@ export default function Home() {
           >
             {/* Video Thumbnail / Player */}
             <div className="relative w-full h-full">
-              <img  src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop"
+              <img  src="/images/chilabacus.jpg"
               alt="HOMAC UK YouTube Channel"
               className="w-full h-full object-cover"/>
               

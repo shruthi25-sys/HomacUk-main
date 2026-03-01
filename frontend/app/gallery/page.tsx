@@ -24,7 +24,62 @@ import {
 } from "lucide-react"
 
 // Timeline data organized by year - Using YOUR ACTUAL IMAGES from the zip
-const initialTimelineData = [
+ const initialTimelineData = [
+  {
+  year: "2026",
+  color: "from-indigo-400 to-blue-500",
+  bgColor: "bg-indigo-50",
+  borderColor: "border-indigo-300",
+  events: [
+    {
+      title: "Competition & Outreach 2026",
+      location: "India",
+      category: "Competition",
+      description: "Student competitions, classroom activities, and large-scale participation during the 2026 academic outreach program.",
+      images: [
+        { src: "/images/PHOTO-2026-02-05-20-20-00(1).jpg", alt: "Students writing competition exam 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(2).jpg", alt: "Crowd gathering outside venue 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(5).jpg", alt: "Organizers and participants group photo 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(6).jpg", alt: "Large student audience assembly 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(11).jpg", alt: "Classroom competition in progress 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(14).jpg", alt: "Student concentrating on exam 2026" },
+        { src: "/images/PHOTO-2026-02-05-20-20-00(15).jpg", alt: "Students outside after competition 2026" }
+      ]
+    }
+  ]
+},
+  {
+    year: "2025",
+    color: "from-violet-400 to-purple-500",
+    bgColor: "bg-violet-50",
+    borderColor: "border-violet-300",
+    events: [
+      {
+        title: "Competition & Awards 2025",
+        location: "India",
+        category: "Competition",
+        description: "Competition, awards ceremony, speeches, and recognition moments from the 2025 event.",
+        images: [
+          { src: "/images/PHOTO-2025-11-16-07-20-18(1).jpg", alt: "Speech at podium 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(3).jpg", alt: "Trophies display 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(4).jpg", alt: "Award presentation 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(5).jpg", alt: "Chief guest speech 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(6).jpg", alt: "Lamp lighting ceremony 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(7).jpg", alt: "Group photo stage 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(10).jpg", alt: "Award distribution 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(18).jpg", alt: "Winners receiving awards 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-18(25).jpg", alt: "Prize distribution moment 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(1).jpg", alt: "Felicitation ceremony 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(4).jpg", alt: "Student speech 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(12).jpg", alt: "Audience view 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(14).jpg", alt: "Trophy lineup close view 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(15).jpg", alt: "Speaker addressing audience 2025" },
+          { src: "/images/PHOTO-2025-11-16-07-20-19(19).jpg", alt: "Award winners group 2025" }
+        ]
+      }
+    ]
+  },
+
   {
     year: "2016",
     color: "from-amber-400 to-orange-500",
