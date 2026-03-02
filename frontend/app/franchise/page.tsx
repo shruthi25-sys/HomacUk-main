@@ -136,7 +136,7 @@ const srilankanFranchises = [
 
 const ukFranchises = [
   { name: "Mr.Senthil Kumar", location: "Edmonton", phone: "07713919296" },
-  { name: "Mrs. Sumathi", location: "Gants Hill & romfort ", phone: "07538673867" },
+  { name: "Mrs. Sumathi", location: "Gants Hill & romford ", phone: "07538673867" },
   { name: "Mrs. Sivarani", location: "Milton Keynes", phone: "01908222907" },
   { name: "Mrs.Sivarubini", location: "Luton", phone: "07980205846" },
   { name: "Mrs.azra", location: "Licesera", phone: "079429602354" },
@@ -146,17 +146,17 @@ const countryContacts = [
   {
     country: "Sri Lanka",
     flag: "🇱🇰",
-    name: "Mrs.Karthii",
-    address: "814/1/1 A/J, Hirinapathuramy Mawatha, Colombo 13, Sri Lanka.",
-    phone: "0094 77153 1164",
+    name: "Mrs.Shiyamala Kannan",
+    address: "15/200, Gunanandha Mawatha , Colombo-13, Sri lanka.",
+    phone: "94 77207 8083",
     email: "homaclanka@gmail.com",
   },
   {
     country: "India",
     flag: "🇮🇳",
-    name: "Mr.Murugesan",
-    address: "50, 80 Feet Road, Karur Post, Karur, Tamil Nadu, India - 639001.",
-    phone: "00919600533344",
+    name: "Mrs.K.Ajitha",
+    address: "495/c.sai children's academy near abi mahal, palaniroad,oddanchatram, Dindigul district, Tamilnadu.",
+    phone: "9841735034",
     email: "homacindia@gmail.com",
   },
   {
@@ -169,11 +169,11 @@ const countryContacts = [
     website: "www.homacswiss.ch",
   },
   {
-    country: "Canada",
-    flag: "🇨🇦",
-    name: "Ms Shakthi",
-    address: "1050 Markham Road, ough, Toronto, ON Canada-M1H2Y7.",
-    phone: "+1 (647) 745-3123",
+    country: "Denmark",
+    flag: "DK",
+    name: "Mr.Charles",
+    address: "Tagensvej 180,32200 kobenhavn, Denmark.",
+    phone: "+45 81 88 7034",
     email: "homacuk@gmail.com",
   },
 ]
@@ -1014,6 +1014,7 @@ export default function Franchise() {
       </div>
 
       <Footer />
+
     </>
   )
 }
